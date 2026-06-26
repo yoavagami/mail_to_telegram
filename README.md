@@ -134,7 +134,7 @@ rm data/seen_ids.json && docker compose restart
 
 | Service       | Cost                          |
 |---------------|-------------------------------|
-| Hetzner CX22  | ~€4/month (shared with other things) |
+| Hetzner CX22 / DigitalOcean Droplet / Fly.io  | ~€4/month (shared with other things) |
 | Claude API    | ~€0.003 per email             |
 | Telegram      | Free                          |
 | **Total**     | **~€4–5/month**               |
