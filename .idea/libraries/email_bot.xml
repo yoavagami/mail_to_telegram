@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="email-bot">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/email-bot.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
